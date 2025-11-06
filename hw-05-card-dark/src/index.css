@@ -1,0 +1,72 @@
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+.page { display: grid; place-items: center; height: 100%; }
+.page--dark { background: #0f0f11; }
+
+.card-dark {
+  width: 520px;
+  background: #191a1f;
+  color: #e6e6ea;
+  border-radius: 12px;
+  padding: 22px 22px 24px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.35);
+  position: relative;
+}
+
+/* бейдж «Новинка 🔥» вверху справа */
+.badge {
+  position: absolute; right: 18px; top: 16px;
+  background: #7f6bb9;
+  color: #0f0f11;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 800;
+  display: inline-flex; gap: 8px; align-items: center;
+}
+.badge .fire { filter: saturate(1.2); }
+
+/* картинка */
+.img { display: grid; place-items: center; margin: 6px 0 10px; }
+.img img { width: 360px; height: 360px; object-fit: contain; }
+
+/* точки-пейджеры */
+.dots { display: flex; justify-content: center; gap: 8px; margin: 6px 0 10px; }
+.dot {
+  width: 10px; height: 10px; border-radius: 50%;
+  background: #5b5d66; opacity: .6;
+}
+.dot.active { opacity: 1; background: #d7d8de; }
+
+/* звезды и (0) */
+.stars { text-align: center; letter-spacing: 3px; margin: 4px 0 6px; color: #d9dadf; }
+.stars .count { letter-spacing: normal; opacity: .8; margin-left: 6px; }
+
+/* свотчи цветов */
+.swatches { display: flex; justify-content: center; gap: 18px; margin: 10px 0 12px; }
+.swatch {
+  width: 34px; height: 34px; border-radius: 50%;
+  border: 2px solid rgba(255,255,255,.35);
+  box-shadow: inset 0 0 0 2px rgba(0,0,0,.4);
+}
+.c1 { background: #465063; }
+.c2 { background: #dcdde1; }
+.c3 { background: #f0b23b; }
+
+/* заголовок */
+.title {
+  text-align: center;
+  font-size: 24px; line-height: 1.25; font-weight: 800;
+  color: #dfe1e8; margin: 4px 0 16px;
+}
+
+/* кнопка предзаказа */
+.cta {
+  display: block; width: 100%;
+  height: 56px; border-radius: 10px; border: 0; cursor: pointer;
+  background: #c3433c;
+  color: #fff; font-size: 20px; font-weight: 800;
+  box-shadow: 0 10px 24px rgba(195, 67, 60, .45);
+}
+.cta:hover { filter: brightness(1.05); }
